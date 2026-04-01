@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+html{
+  scroll-behavior: smooth;
+}
+body {
+  background:  rgb(1, 21, 37)            ;
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  
+}
+.section {
+  padding: 3rem 0;
+}
+
+@media (min-width: 640px){
+  .section {
+    padding: 4rem;
+  }
+}
+@media (min-width: 768px){
+  .section {
+    padding: 5rem 0;
+  }
+}
+
+.btn {
+  @apply flex justify-center items-center gap-2 capitalize text-white py-2 px-6 rounded-md transition-all shadow-lg whitespace-nowrap
+}
+
+.btn-primery {
+  @apply bg-sky-600 hover:bg-sky-500
+}
+
+.btn-scondary{
+  @apply bg-slate-800 hover:bg-sky-700
+}
+
+.btn-outline {
+  @apply border border-slate-600 hover:bg-slate-800
+}
+
+.bubble {
+  @apply absolute -z-10 rounded-full blur-3xl opacity-20
+}
